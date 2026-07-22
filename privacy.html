@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Omi</title>
-  <meta name="description" content="Privacy Policy for the Omi iOS app.">
+  <title>Privacy Policy — Gora</title>
+  <meta name="description" content="Privacy Policy for the Gora iOS app.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,86 +13,145 @@
     <a class="back-link" href="index.html">← Back to home</a>
 
     <h1>Privacy Policy</h1>
-    <p class="effective">Effective date: July 2026</p>
+    <p class="effective">Effective date: 22 July 2026</p>
 
     <p>
-      This Privacy Policy explains what information the Omi mobile application ("Omi", "we", "us")
-      collects, how we use it, and the choices you have. By using the App, you agree to the
-      practices described here.
+      This Privacy Policy explains what information the Gora mobile application ("Gora", "we", "us")
+      collects, how it is collected, how we use it, who we share it with, and the choices you have.
     </p>
 
-    <h2>1. Information We Collect</h2>
+    <h2>1. Information We Collect and How We Collect It</h2>
     <ul>
-      <li><strong>Prompts and generation settings</strong> — the text prompts, style, and format choices you submit to generate videos.</li>
-      <li><strong>Uploaded videos</strong> — videos you choose to upload are processed solely to power your generation requests.</li>
-      <li><strong>Basic device information</strong> — device model, operating system version, app version, and language, used for compatibility and troubleshooting.</li>
+      <li><strong>Prompts and generation settings</strong> — the text prompt you type and the style and size you select. Collected directly from you, in the app, when you tap Generate.</li>
+      <li><strong>Videos you attach</strong> — collected only when you personally pick a video from your photo library. Gora never scans, reads or uploads your library; it receives only the single file you choose.</li>
+      <li><strong>Basic request data</strong> — device model, operating system version, app version, language, IP address and timestamp, sent automatically with each network request to our servers and used for compatibility, troubleshooting and abuse prevention.</li>
       <li><strong>Subscription status</strong> — whether you have an active subscription, received from Apple. We never receive or store your payment card details; all payments are handled by Apple.</li>
     </ul>
+    <p>
+      Gora has <strong>no user accounts</strong>. We do not collect your name, e-mail address,
+      phone number, contacts, precise location, photos you did not select, or any advertising
+      identifier.
+    </p>
 
     <h2>2. How We Use Your Information</h2>
     <ul>
-      <li>To generate videos from your prompts and uploads and deliver the results to you.</li>
-      <li>To operate, maintain, and improve the App and diagnose technical issues.</li>
+      <li>To generate videos from your prompts and attachments and deliver the results to you.</li>
+      <li>To operate, maintain and improve the App and diagnose technical issues.</li>
       <li>To verify subscription entitlements and provide premium features.</li>
       <li>To respond to your support requests.</li>
     </ul>
-
-    <h2>3. Third Parties We Share Data With</h2>
-    <ul>
-      <li><strong>AI generation provider</strong> — your prompts and uploaded videos are transmitted to our AI video generation API provider solely to fulfill your generation requests.</li>
-      <li><strong>Apple</strong> — subscription purchases and management are handled entirely by Apple through the App Store.</li>
-    </ul>
     <p>
-      We do <strong>not</strong> sell your personal data, and the App does not serve third-party
-      advertising.
+      We do <strong>not</strong> use your prompts or your videos to train any artificial
+      intelligence model, and we do not use them for advertising or profiling.
     </p>
 
-    <h2>4. Data Retention and Deletion</h2>
+    <h2>3. Third-Party AI Processing</h2>
     <p>
-      We retain your data only as long as needed to provide the service and meet legal obligations.
-      You can request deletion of your data at any time by emailing
+      Gora does not generate video on your device. To produce a result, your request is sent to a
+      third-party artificial intelligence service. Before this happens for the first time, the App
+      shows you a disclosure screen naming exactly what is sent and to whom, and asks for your
+      explicit permission. Nothing is sent unless you agree.
+    </p>
+    <ul>
+      <li>
+        <strong>Who receives it — fal.ai.</strong> fal.ai is the AI processing provider that runs
+        the generation model on our behalf. The model itself is Google's Gemini video model, hosted
+        on fal.ai's infrastructure. See
+        <a href="https://fal.ai/privacy" rel="noopener">fal.ai's privacy policy</a>.
+      </li>
+      <li>
+        <strong>What is sent.</strong> Your text prompt, the style and aspect ratio you chose, and —
+        only if you attached one — the video file you selected. A video you attach is uploaded
+        directly from your device to fal.ai's storage; the file itself never passes through or is
+        stored on our own servers.
+      </li>
+      <li>
+        <strong>What is never sent.</strong> No name, e-mail address, contacts, location, payment
+        details or device advertising identifier is sent to fal.ai. Requests carry no account or
+        user identifier, because the App has none.
+      </li>
+      <li>
+        <strong>Protection.</strong> fal.ai processes this data as our service provider, solely to
+        produce your result. Its terms require it to protect your data to a standard equal to the
+        one described in this policy, and do not permit it to use your content to train models or
+        for any independent purpose of its own.
+      </li>
+    </ul>
+    <p>
+      <strong>Apple</strong> — subscription purchases, renewals and cancellations are handled
+      entirely by Apple through the App Store.
+    </p>
+    <p>
+      We do <strong>not</strong> sell or share your personal data for cross-context behavioural
+      advertising, and the App serves no third-party advertising.
+    </p>
+
+    <h2>4. Your Consent, and How to Withdraw It</h2>
+    <p>
+      Permission for the third-party AI processing described in Section 3 is asked for inside the
+      App, before any data is sent, and is recorded on your device. You can review what you agreed
+      to, and withdraw that permission at any time, under
+      <strong>Settings › Legal › AI Data Sharing</strong>. Withdrawing stops all transmission to
+      fal.ai; no new videos can be generated until you agree again. Withdrawal does not affect
+      processing already carried out.
+    </p>
+
+    <h2>5. Data Retention and Deletion</h2>
+    <p>
+      Our own servers keep no copy of your prompts or your videos; requests are relayed and not
+      archived. fal.ai retains your prompt, any attached video and the generated result only for as
+      long as it needs to run the job and return the result to you, in line with its own retention
+      practices. Generated videos you save are stored by you, in your own photo library, and are
+      under your control.
+    </p>
+    <p>
+      You can request deletion of any data we hold at any time by e-mailing
       <a href="mailto:efeozdemirr11@gmail.com">efeozdemirr11@gmail.com</a>; we will respond within a
       reasonable timeframe and delete data we are not legally required to keep.
     </p>
 
-    <h2>5. Children's Privacy</h2>
+    <h2>6. Children's Privacy</h2>
     <p>
-      Omi is not directed to children under 13, and we do not knowingly collect personal
+      Gora is not directed to children under 13, and we do not knowingly collect personal
       information from children under 13. If you believe a child has provided us personal
       information, contact us and we will delete it.
     </p>
 
-    <h2>6. Security</h2>
+    <h2>7. Security</h2>
     <p>
       We use reasonable technical and organizational measures to protect your information,
-      including encrypted transmission (HTTPS/TLS). No method of transmission or storage is 100%
-      secure, so we cannot guarantee absolute security.
+      including encrypted transmission (HTTPS/TLS) for every request, both to our servers and to
+      fal.ai. No method of transmission or storage is 100% secure, so we cannot guarantee absolute
+      security.
     </p>
 
-    <h2>7. International Transfers</h2>
+    <h2>8. International Transfers</h2>
     <p>
       Your information may be processed on servers located outside your country of residence,
-      including by our AI generation provider. Where required, we take steps to ensure such
-      transfers comply with applicable data protection law.
+      including by fal.ai in the United States. Where required, we rely on appropriate safeguards
+      (such as the European Commission's Standard Contractual Clauses) to ensure such transfers
+      comply with applicable data protection law.
     </p>
 
-    <h2>8. Your Rights</h2>
+    <h2>9. Your Rights</h2>
     <p>
       Depending on where you live (including under the GDPR and CCPA), you may have the right to
       access, correct, delete, or receive a copy of your personal data, to object to or restrict
       certain processing, and to withdraw consent. California residents also have the right not to
       receive discriminatory treatment for exercising their rights. To exercise any of these
-      rights, email us at
+      rights, e-mail us at
       <a href="mailto:efeozdemirr11@gmail.com">efeozdemirr11@gmail.com</a>.
     </p>
 
-    <h2>9. Changes to This Policy</h2>
+    <h2>10. Changes to This Policy</h2>
     <p>
       We may update this Privacy Policy from time to time. Material changes will be communicated
-      in the App or on this page, and the effective date above will be updated.
+      in the App or on this page, and the effective date above will be updated. If what we send to
+      a third-party AI service, or who we send it to, changes materially, the App will ask for your
+      permission again.
     </p>
 
-    <h2>10. Contact</h2>
+    <h2>11. Contact</h2>
     <p>
       Questions about this Privacy Policy? Contact us at
       <a href="mailto:efeozdemirr11@gmail.com">efeozdemirr11@gmail.com</a>.
@@ -103,7 +162,7 @@
     <p class="footer-links">
       <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms of Use</a>
     </p>
-    <p class="copyright">© 2026 Omi</p>
+    <p class="copyright">© 2026 Gora</p>
   </footer>
 
 </body>
